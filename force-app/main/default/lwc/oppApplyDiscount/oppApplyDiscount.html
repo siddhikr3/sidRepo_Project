@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Apply Discount">
+        <div class="slds-p-around_medium">
+            <lightning-input type="number"
+                             label="Discount Percentage"
+                             value={discountPercentage}
+                             onchange={handleDiscountChange}>
+            </lightning-input>
+            <p class="slds-m-top_small">
+                <strong>Final Amount :</strong> {finalAmount}
+            </p>
+
+            <lightning-button label="Apply Discount" variant="brand" class="slds-m-top_medium" onclick={startFlow}></lightning-button>
+            <template lwc:if={startFlowFlag}>
+            <lightning-flow flow-api-name="Apply_discount_on_opportunity" flow-input-variables={flowInputs} onstatuschange={handleStatusChange}></lightning-flow>
+            </template>
+        </div>
+    </lightning-card>
+    
+</template>

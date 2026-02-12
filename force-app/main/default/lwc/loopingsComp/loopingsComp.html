@@ -1,0 +1,9 @@
+<template>
+    <lightning-card title="loopings my object">
+      <div class="slds-var-p-aroung_small">
+        <template for:each={contactList} for:item="contacts">
+            <p key={contacts.id}>{contacts.fname} {contacts.lname}</p>
+        </template>
+      </div>
+    </lightning-card>
+</template>

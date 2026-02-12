@@ -1,0 +1,11 @@
+<template>
+<lightning-card title="Conditional Rendering">
+    <div class="slds-p-around_small">
+        <lightning-input type="checkbox" label="Display Message" onchange={changeHandler}></lightning-input>
+    </div>
+    <div class="slds-p-around_small">
+        <template lwc:if ={displayMessage}>Message from 'Salesforce' Happy Learning </template>
+        <template lwc:else> You are not authorized to see this message </template>  
+    </div>
+</lightning-card>
+</template>

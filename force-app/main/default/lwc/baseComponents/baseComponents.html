@@ -1,0 +1,92 @@
+<template>
+    <lightning-card title="Base Components Demo">
+        <div class="slds-p-around_medium slds-grid slds-wrap slds-gutters">
+
+            <!-- Text Input -->
+            <lightning-input
+                label="Name"
+                value={name}
+                required
+                onchange={handleChange}
+                data-field="name">
+            </lightning-input>
+
+            <!-- Text Area -->
+            <lightning-textarea
+                label="Description"
+                value={description}
+                onchange={handleChange}
+                data-field="description">
+            </lightning-textarea>
+
+            <!-- Checkbox Group -->
+            <lightning-checkbox-group
+                label="Skills"
+                options={skillOptions}
+                value={skills}
+                onchange={handleChange}
+                data-field="skills">
+            </lightning-checkbox-group>
+
+            <!-- Radio Group -->
+            <lightning-radio-group
+                label="Experience Level"
+                options={experienceOptions}
+                value={experience}
+                type="radio"
+                onchange={handleChange}
+                data-field="experience">
+            </lightning-radio-group>
+
+            <!-- Combobox -->
+            <lightning-combobox
+                label="Department"
+                options={departmentOptions}
+                value={department}
+                onchange={handleChange}
+                data-field="department">
+            </lightning-combobox>
+
+            <!-- Dual Listbox -->
+            <lightning-dual-listbox
+                label="Assigned Products"
+                source-label="Available"
+                selected-label="Selected"
+                options={productOptions}
+                value={products}
+                onchange={handleChange}
+                data-field="products">
+            </lightning-dual-listbox>
+
+            <!-- Slider -->
+            <lightning-slider
+                label="Satisfaction Level"
+                min="0"
+                max="10"
+                value={rating}
+                onchange={handleChange}
+                data-field="rating">
+            </lightning-slider>
+
+            <!-- Record-based Fields -->
+            <lightning-record-edit-form
+                object-api-name="Account"
+                record-id={recordId}>
+
+                <lightning-input-field field-name="Name"></lightning-input-field>
+                <lightning-output-field field-name="Industry"></lightning-output-field>
+
+            </lightning-record-edit-form>
+
+            <!-- File Upload -->
+            <lightning-file-upload
+                label="Upload Documents"
+                name="fileUploader"
+                record-id={recordId}
+                accept={acceptedFormats}
+                multiple>
+            </lightning-file-upload>
+
+        </div>
+    </lightning-card>
+</template>

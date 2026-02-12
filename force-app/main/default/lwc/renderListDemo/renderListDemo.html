@@ -1,0 +1,10 @@
+<template>
+    <lightning-card title="Super Sars">
+        <div class="slds-p-centre-x-small"> 
+            <template for:each={superStars} for:item="star">
+            <p key={star}> {star}</p>
+            </template>
+        </div>
+    </lightning-card>
+    
+</template>

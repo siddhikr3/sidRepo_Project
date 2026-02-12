@@ -1,0 +1,21 @@
+<template>
+      <lightning-card title ="Custimize your Account" icon-name="standard:account">
+    <div class ="slds-p-left_x-small">
+     <div class ="slds-p-right_x-small">
+      <lightning-input type ="text" label = "Account Name" name="AccName"  value ={recAccount.Name}  onchange={handlechange}></lightning-input>
+      <lightning-input type ="number" label ="Age" name="age"   value ={recAccount.Age__c}  onchange ={handlechange}></lightning-input>
+      <lightning-input type ="date" name="dob"  label ="Date of Birth"  value ={recAccount.DateofBirth} onchange ={handlechange}></lightning-input>
+      <lightning-combobox name = "cources" label ="select a course" value ={recAccount.Courses__c} placeholder="select a course" 
+                          options={options} onchange={handlechange}></lightning-combobox>
+
+      <lightning-input type = "checkbox" name="married" label ="Are you married" checked ={recAccount.ismarried__c} onchange ={handlechange}></lightning-input>
+      <lightning-record-picker label ="Select Account" placeholder="Type Something..."  object-api-name="Account"></lightning-record-picker>
+    </div>
+    </div>
+
+    <div class ="slds-p-left_x-small">
+      <lightning-button label="save" variant="brand" onclick={handlesave}></lightning-button>
+    </div>
+  
+  </lightning-card>
+</template>

@@ -1,0 +1,23 @@
+.scroll-container {
+    height: 400px;
+    overflow-y: scroll;
+    border: 1px solid #d8d8d8;
+    padding: 10px;
+}
+
+.record {
+    padding: 10px;
+    border-bottom: 1px solid #ececec;
+}
+
+.loading {
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.end-msg {
+    text-align: center;
+    padding: 10px;
+    color: gray;
+}

@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Parent component">
+        <template lwc:if ={eventReceived}>
+        Received this value from child : 
+        <p> {selectedProduct.id}  {selectedProduct.name}</p>
+        <p> {timestamp}</p>
+        <p> {selectedby}</p>
+        </template>
+        <c-child-event-trigger onsendproductselected={handleProductSelection}></c-child-event-trigger>
+    </lightning-card>  
+</template>

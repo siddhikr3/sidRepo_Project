@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Account Records">
+    <div class="scroll-container" onscroll={handleScroll}>
+        <template for:each={accounts} for:item="acc">
+            <div key={acc.Id} class="record">
+                <p><strong>{acc.Name}</strong></p>
+                <p>{acc.Industry}</p>
+            </div>
+        </template>
+
+        <template if:true={isLoading}>
+            <div class="loading">Loading...</div>
+        </template>
+
+        <template if:true={allDataLoaded}>
+            <div class="end-msg">No more records</div>
+        </template>
+    </div>
+</lightning-card>
+
+</template>

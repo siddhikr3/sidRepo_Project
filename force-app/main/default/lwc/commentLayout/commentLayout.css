@@ -1,0 +1,22 @@
+.container {
+    padding: 12px;
+}
+
+/* Top big box */
+.top-box {
+    border: 2px solid black;
+    padding: 16px;
+    margin-bottom: 20px;
+    min-height: 150px;
+}
+
+/* Bottom boxes */
+.bottom-box {
+    border: 2px solid black;
+    padding: 16px;
+    min-height: 80px;
+}
+
+.bottom-section {
+    margin-top: 10px;
+}

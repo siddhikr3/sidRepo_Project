@@ -1,0 +1,12 @@
+<template>
+    <lightning-button
+        label="Show Details"
+        onclick={handleToggle}>
+    </lightning-button>
+
+    <template if:true={showDetails}>
+        <p class="slds-m-top_medium">
+            Account Details are visible now.
+        </p>
+    </template>
+</template>
