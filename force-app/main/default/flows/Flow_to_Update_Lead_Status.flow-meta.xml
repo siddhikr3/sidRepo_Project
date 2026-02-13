@@ -25,10 +25,16 @@
     </processMetadataValues>
     <processType>AutoLaunchedFlow</processType>
     <recordUpdates>
-        <name>Update_Lead_Status_and_Lead_Source</name>
-        <label>Update Lead Status and Lead Source</label>
+        <name>Update_Lead_Status_and_Lead_Source_and_Industry</name>
+        <label>Update Lead Status and Lead Source and Industry</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
+        <inputAssignments>
+            <field>Industry</field>
+            <value>
+                <stringValue>Unidentified</stringValue>
+            </value>
+        </inputAssignments>
         <inputAssignments>
             <field>LeadSource</field>
             <value>
@@ -47,10 +53,18 @@
         <locationX>0</locationX>
         <locationY>0</locationY>
         <connector>
-            <targetReference>Update_Lead_Status_and_Lead_Source</targetReference>
+            <targetReference>Update_Lead_Status_and_Lead_Source_and_Industry</targetReference>
         </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Industry</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
         <object>Lead</object>
-        <recordTriggerType>Create</recordTriggerType>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
         <triggerType>RecordBeforeSave</triggerType>
     </start>
     <status>Active</status>
